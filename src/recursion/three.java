@@ -7,14 +7,12 @@ public class three {
 
     static void printNumbers(int n) {
         if (n == 1) {
-            System.out.println(2);
             return;
         }
+        printNumbers(n - 1); //put this line here because we wanna print 2 4 6 not 6 4 2
+
         if (n % 2 == 0) {
             System.out.println(n);
         }
-            printNumbers(n - 1);//so we took the recursive case outside of the if condition so
-        //even if the condition is false the recursion moves forward and doesnt stop.
-
     }
 }
