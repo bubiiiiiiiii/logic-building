@@ -12,8 +12,9 @@ public class three {
         }
         if (n % 2 == 0) {
             System.out.println(n);
-            printNumbers(n - 1);//if i do it like this if will only check the condition for 6 and then
-            //stops printing recursion ends.
         }
+            printNumbers(n - 1);//so we took the recursive case outside of the if condition so
+        //even if the condition is false the recursion moves forward and doesnt stop.
+
     }
 }
