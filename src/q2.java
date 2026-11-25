@@ -1,12 +1,21 @@
 //check if a number is a prime number
 public class q2 {
     public static void main(String[] args) {
-        int a;
-        if(a%1==0 && a%a==0){
-            System.out.println("variable is a prime number");
-        }else(a%2==0){
-            System.out.println("variable is not a prime number");
+        int a = 2;
+        boolean isPrime = true;
+        if(a<=1){
+            isPrime = false;
+        }else{
+        for(int i=2; i<a; i++){ //this solves the previous problem where we were only dividing till 2
+            //here it divides with all number up until our given variable
+            if(a%i==0){
+                isPrime = false;
+            }
         }
-
     }
-}  //where i fked up in this one?? take 9 its divisible by 1 and itself but its also divisible by 3 so its not prime
+        if(isPrime){
+            System.out.println("variable is a prime number");
+        }else{
+            System.out.println("is not a prime number");
+        }
+}}
