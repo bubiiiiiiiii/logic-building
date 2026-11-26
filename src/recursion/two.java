@@ -5,9 +5,8 @@ public class two {
         printDown(5);
     }
     static void printDown(int n){
-        if(n==1) {
-            System.out.println(1);
-            return;
+        if(n==0) {  //made base case n==0 instead of 1
+            return;   //removed sout(1) from here
         }
         System.out.println(n);
         printDown(n-1);
