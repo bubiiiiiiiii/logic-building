@@ -6,8 +6,8 @@ public class one {
     }
         static void printNumbers(int n) {
 
-            if (n == 1) {  //base case
-                System.out.println(1);
+            if (n == 0) {  //base case  //changed base case from 1 to 0
+               // System.out.println(1);  //dont need this line
                 return;
             }
 
