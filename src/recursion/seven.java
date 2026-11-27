@@ -4,13 +4,13 @@ public class seven {
     public static void main(String[] args) {
       //  System.out.println(countDigits(34567800));
 
-        int n = 1234;
-        int count = 0;
-        for(int i=0; n>0;i++){
-            count++;
-            n=n/10;  // this is how i would solve the question if i was dumb
-            System.out.println(count);
-        }
+      int n = 12345;
+      int count = 0;
+      while(n>0){
+          count++;
+          n = n/10;
+      }
+        System.out.println(count);  //still a dumb way but we don't need to use two variables we can just use count
       //  System.out.println();
 
     }
