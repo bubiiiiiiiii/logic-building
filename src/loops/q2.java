@@ -1,6 +1,6 @@
-package recursion;
+package loops;
 //reverse
-public class eight {
+public class q2 {
     public static void main(String[] args) {
         int n = 123;
         int reverse = 0;
