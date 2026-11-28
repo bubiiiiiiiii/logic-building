@@ -5,7 +5,7 @@ public class q5 {
         int n = 1233333444;
         int target = 3;
         int count = 0;
-        for (;n>0;) {
+        while (n>0) {  //improvement
             int digit = n%10;  //improvement
             if(digit==target){
                 count++;
