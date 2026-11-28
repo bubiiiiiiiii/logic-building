@@ -11,4 +11,5 @@ public class q2 {
         }
         System.out.println(reverse);
     }  //three variables n stores the original number digit stores the extracted digit and reverse stores the reversed number
-}
+} //we r using the digit variable because we r checking individual digits and not the entire number
+//if we were checking entire number we could have easily just used n instead of creating another variable digit
