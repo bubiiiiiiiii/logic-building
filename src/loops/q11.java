@@ -17,7 +17,7 @@ public class q11 {
             System.out.println("number is prime");
         }else{
             System.out.println("number is not prime");
-        }
-
+        }  //so currently its checking from 2 to every number up to n-1 for divisibility
+           //we do not really want that so we will optimize it
     }
 }
