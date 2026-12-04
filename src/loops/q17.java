@@ -1,5 +1,5 @@
 package loops;
-
+//pattern 6
 public class q17 {
     public static void main(String[] args) {
         for(int i = 1; i<=4; i++){
