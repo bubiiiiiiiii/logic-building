@@ -3,10 +3,19 @@ package method;
 //it is easy imagine u want to greet someone daily instead of writing 'hello' on a daily basis i can just create a method and call it whenever i want.
 //method has: declaration, body, and execution or call
 public class q1 {
-    static void greet(){  //method  declaration
-        System.out.println("Hello");//method body
-    }
-    public static void main(String[] args) {
-        greet(); //calling the method
-    }
-}
+   /* static void greet(){  //method  declaration
+        System.out.println("Hello");//method body  */
+   static void greet(String name) {
+       System.out.println("hello" + " " + name);  //now it is a small message but this could be also a long message and writing it could be time wasting
+   }
+       public static void main(String[] args) {
+           greet("bhoomi"); //calling the method
+       }
+   }
+
+    //now let us say i want to greet people individually keeping the message same just change the name
+    //i can also pass parameters to the method
+
+
+
+
