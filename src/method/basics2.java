@@ -13,5 +13,10 @@ public class basics2 {
     public static void main(String[] args) {
            int result = sum(3,4);  //method is called here and another variable result stores the arguments
         System.out.println(result);  //then this displays the result
-    }
+    }  //flow for return in methods
+    //1 method is created with parameters and a return type
+    //2 when sum(3,4) is called the method is called
+    //3 a receives 3 and b receives 4
+    //4 return a+b calculates the result and sends it back to result
+    //5 result variable stores the calculated value and prints it
 }
