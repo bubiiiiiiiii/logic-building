@@ -7,7 +7,7 @@ public class basics2 {
     }
     public static void main(String[] args) {
           sum(2,4);  */
-       static int sum(int a, int b){
+      /* static int sum(int a, int b){
            return a+b;  //here we're returning a value everytime a method is called it does not simply display the answer
        }
     public static void main(String[] args) {
@@ -19,4 +19,19 @@ public class basics2 {
     //3 a receives 3 and b receives 4
     //4 return a+b calculates the result and sends it back to result
     //5 result variable stores the calculated value and prints it
+}  */
+     static int sum(int a, int b){
+         return a+b;
+     }
+
+    public static void main(String[] args) {
+        int result = sum(4,5);
+        int square = result*result;
+        int doubled = result*2;
+        System.out.println(result);
+        System.out.println(square);
+        System.out.println(doubled);
+    }
 }
+//return-type methods let us use the result in further calculations instead of just displaying it.
+
