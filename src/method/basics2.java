@@ -20,8 +20,8 @@ public class basics2 {
     //4 return a+b calculates the result and sends it back to result
     //5 result variable stores the calculated value and prints it
 }  */
-     static int sum(int a, int b){
-         return a+b;
+    /* static int sum(int a,int b){
+         return a +b;
      }
 
     public static void main(String[] args) {
@@ -32,6 +32,24 @@ public class basics2 {
         System.out.println(square);
         System.out.println(doubled);
     }
-}
+}  */
 //return-type methods let us use the result in further calculations instead of just displaying it.
+
+
+//for the same calculation if i was using print instead of return it would look something like this
+static void sum(int a , int b){
+    System.out.println(a+b);
+}
+static void square(int a){
+    System.out.println(a*a);
+}
+static void doubled(int a){
+    System.out.println(a*2);
+}
+
+    public static void main(String[] args) {
+        sum(8, 9);
+        square(3);
+        doubled(6);
+    }}  //notice how i have to use 3 different methods here that is what return saves us from
 
