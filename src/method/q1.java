@@ -15,6 +15,7 @@ public class q1 {
 
     //now let us say i want to greet people individually keeping the message same just change the name
     //i can also pass parameters to the method
+    //ok so the variable inside the brackets of a method r parameters and the actual values passed r arguments
 
 
 
