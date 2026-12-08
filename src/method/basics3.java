@@ -7,6 +7,6 @@ public class basics3 {
     }
     public static void main(String[] args) {
         System.out.println(isEven(9));
-        System.out.println(isEven(8));
+        System.out.println(isEven(8));  //this is actually one of the benefits of return type too
     }
 }
