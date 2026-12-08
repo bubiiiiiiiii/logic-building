@@ -5,11 +5,13 @@ package method;
 public class q1 {
    /* static void greet(){  //method  declaration
         System.out.println("Hello");//method body  */
-   static void greet(String name) {
-       System.out.println("hello" + " " + name);  //now it is a small message but this could be also a long message and writing it could be time wasting
+    //a method can accept multiple parameters
+   static void greet(String name, String compliment) {
+       System.out.println("hello" + " " + name + " " + compliment);  //now it is a small message but this could be also a long message and writing it could be time wasting
    }
        public static void main(String[] args) {
-           greet("bhoomi"); //calling the method
+           greet("bhoomi", "gorgeous"); //calling the method
+           greet("naman", "handsome");// complimenting different genders differently
        }
    }
 
