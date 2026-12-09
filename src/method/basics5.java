@@ -14,4 +14,13 @@ public class basics5 {
         show(5, 10);
     }
 
+}  /*
+//can this be called a valid method overload
+static int calculate(int a) {
+    return a * 2;
 }
+
+static double calculate(int a) {
+    return a * 2.0;
+}  */ //NO, WHY?? because for method to overload the list of parameter must differ(list of parameter not just the number of parameter)
+//the return type of the method does not have anything to do with it
