@@ -13,7 +13,7 @@ public class basics6 {
 
     void showAge() {
         System.out.println(age);
-    }
+    }  //age belongs to an object of the class.
 
     //static variable: inside class outside method with static
     static int count = 10;
