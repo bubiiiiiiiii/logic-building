@@ -6,7 +6,7 @@ public class basics6 {
     static void greet() {
         int age = 20;  //age is a local variable
         System.out.println(age);
-    }
+    }  //It can be accessed inside greet(), but not directly inside another method.
 
     //instance variable: inside class outside method without static
     int age = 20;
