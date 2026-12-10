@@ -1,4 +1,24 @@
 package method;
 //scope in java
 public class basics6 {
+
+    //local variable: declared inside method
+    static void greet() {
+        int age = 20;  //age is a local variable
+        System.out.println(age);
+    }
+
+    //instance variable: inside class outside method without static
+    int age = 20;
+
+    void showAge() {
+        System.out.println(age);
+    }
+
+    //static variable: inside class outside method with static
+    static int count = 10;
+
+    static void showCount() {
+        System.out.println(count);
+    }
 }
