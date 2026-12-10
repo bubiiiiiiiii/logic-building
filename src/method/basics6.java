@@ -20,5 +20,5 @@ public class basics6 {
 
     static void showCount() {
         System.out.println(count);
-    }
+    }  //A static variable belongs to the class rather than an individual object.
 }
