@@ -50,5 +50,14 @@ public class basics6 {
     static void method4() {
         int y = 50;
         System.out.println(y);
+    }}
+
+
+
+    //Variables declared inside an if, else, or loop block also have limited scope.
+    /*if (true) {
+        int num = 10;
+        System.out.println(num); // Valid
     }
-}
+    System.out.println(num); // Error why?? because num exists inside the if block only
+} */
