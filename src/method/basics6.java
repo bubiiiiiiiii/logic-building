@@ -34,4 +34,21 @@ public class basics6 {
         System.out.println(x);
         System.out.println(y);
     }
+
+
+
+    //another test:Are these two y variables allowed to exist simultaneously? Why?
+    static void method3() {
+        int y = 20;
+        System.out.println(y);
+    }
+//- y = 20 belongs to method1().
+//- y = 50 belongs to method2().
+//- Each method has its own local scope.
+//- Neither method can directly access the other's y.
+//Even though they have the same name, Java treats them as separate variables.
+    static void method4() {
+        int y = 50;
+        System.out.println(y);
+    }
 }
