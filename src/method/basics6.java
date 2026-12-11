@@ -50,7 +50,7 @@ public class basics6 {
     static void method4() {
         int y = 50;
         System.out.println(y);
-    }}
+    }
 
 
 
@@ -61,3 +61,16 @@ public class basics6 {
     }
     System.out.println(num); // Error why?? because num exists inside the if block only
 } */
+
+
+    //testing
+static void test() {
+    int x = 10;
+
+    if (x > 5) {
+        int y = 20;
+    }
+
+    System.out.println(x);  //valid: scope is inside class
+    System.out.println(y);  //error: scope inside if block
+}}
