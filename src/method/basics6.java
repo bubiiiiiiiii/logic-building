@@ -4,7 +4,7 @@ public class basics6 {
 
     //local variable: declared inside method
     static void greet() {
-        int age = 20;  //age is a local variable
+        int age = 20;  //age is a local variable  //a local variable must be initialized before we use it
         System.out.println(age);
     }  //It can be accessed inside greet(), but not directly inside another method.
 
@@ -21,4 +21,5 @@ public class basics6 {
     static void showCount() {
         System.out.println(count);
     }  //A static variable belongs to the class rather than an individual object.
+    //static and instance variable can be used without initializing, they receive default values
 }
