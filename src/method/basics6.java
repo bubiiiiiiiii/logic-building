@@ -32,7 +32,7 @@ public class basics6 {
 
     static void method2() {
         System.out.println(x);
-        System.out.println(y);
+       // System.out.println(y);
     }
 
 
@@ -72,5 +72,5 @@ static void test() {
     }
 
     System.out.println(x);  //valid: scope is inside class
-    System.out.println(y);  //error: scope inside if block
+    //System.out.println(y);  //error: scope inside if block
 }}

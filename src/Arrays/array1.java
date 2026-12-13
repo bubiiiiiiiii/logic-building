@@ -30,6 +30,10 @@ public class array1 {
         System.out.println(numbers[2]);
         //modifying an element
         numbers[2] = 100;
+
+        //Java provides a built-in property called .length to find the number of elements in an array.
+        int[] arr = {5, 10, 15, 20};
+        System.out.println(arr.length);
     }
 
 }
