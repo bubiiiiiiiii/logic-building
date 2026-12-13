@@ -26,6 +26,8 @@ public class array1 {
         num[2] = 30;
         num[3] = 40;
         num[4] = 50;
+        //accessing an element
+        System.out.println(numbers[2]);
     }
 
 }
