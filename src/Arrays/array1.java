@@ -1,21 +1,31 @@
 package Arrays;
+import java.util.*;
 //we're finally on arrays lets fking goooooooo!!
 public class array1 {
-    //imagine we need to store the marks of 5 students without arrays
-    int mark1 = 85;
-    int mark2 = 90;
-    int mark3 = 76;
-    int mark4 = 88;
-    int mark5 = 95;
-    //with array
-    int[] marks = {85, 90, 76, 88, 95};
-    //declaring an array
-    //two ways
-    //1st: declare and initialize together
-    int[] numbers = {10, 20, 30, 40, 50};
-    //2nd:declare first assign values later
-    int[] num = new int[5];
-    //int[] means we're creating an integer array.
-    //numbers is the array name.
-    //new int[5] creates space for 5 integers.
+    public static void main(String[] args) {
+        //imagine we need to store the marks of 5 students without arrays
+        int mark1 = 85;
+        int mark2 = 90;
+        int mark3 = 76;
+        int mark4 = 88;
+        int mark5 = 95;
+        //with array
+        int[] marks = {85, 90, 76, 88, 95};
+        //declaring an array
+        //two ways
+        //1st: declare and initialize together
+        int[] numbers = {10, 20, 30, 40, 50};
+        //2nd:declare first assign values later
+        int[] num = new int[5];
+        //int[] means we're creating an integer array.
+        //numbers is the array name.
+        //new int[5] creates space for 5 integers.
+        //we can assign values individually
+        num[0] = 10;
+        num[1] = 20;
+        num[2] = 30;
+        num[3] = 40;
+        num[4] = 50;
+    }
+
 }
