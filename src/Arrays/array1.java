@@ -9,4 +9,10 @@ public class array1 {
     int mark5 = 95;
     //with array
     int[] marks = {85, 90, 76, 88, 95};
+    //declaring an array
+    //two ways
+    //1st: declare and initialize together
+    int[] numbers = {10, 20, 30, 40, 50};
+    //2nd:declare first assign values later
+    int[] num = new int[5];
 }
