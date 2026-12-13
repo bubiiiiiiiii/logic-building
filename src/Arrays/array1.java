@@ -28,6 +28,8 @@ public class array1 {
         num[4] = 50;
         //accessing an element
         System.out.println(numbers[2]);
+        //modifying an element
+        numbers[2] = 100;
     }
 
 }
