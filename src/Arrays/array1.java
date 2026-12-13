@@ -15,4 +15,7 @@ public class array1 {
     int[] numbers = {10, 20, 30, 40, 50};
     //2nd:declare first assign values later
     int[] num = new int[5];
+    //int[] means we're creating an integer array.
+    //numbers is the array name.
+    //new int[5] creates space for 5 integers.
 }
