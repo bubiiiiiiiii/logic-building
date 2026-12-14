@@ -57,8 +57,10 @@ public class array1 {
         int[] c = {12,43,45,65};
         int sum = 0;
         for(int i = 0; i<c.length;i++){
-            System.out.println(c[i] + sum);//this is wrong it prints sum + element currently at i separately not the total sum
+          //  System.out.println(c[i] + sum);//this is wrong it prints sum + element currently at i separately not the total sum
+            sum = sum + c[i];  //correct way
         }
+        System.out.println(sum);
     }
 
 }
