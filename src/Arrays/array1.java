@@ -54,12 +54,12 @@ public class array1 {
         }
 
         //sum of array  //let's find average of this too
-        float[] c = {12,43,45,65};
-        float sum = 0;
+        int[] c = {12,43,45,65};
+        float sum = 0;  //just need to make the sum as float to get the exact decimal values in average rest is unnecessary
         float avg = 0;  //converted in float to get decimal value
-        for(float i = 0; i<c.length;i++){
+        for(int i = 0; i<c.length;i++){
           //  System.out.println(c[i] + sum);//this is wrong it prints sum + element currently at i separately not the total sum
-            sum = sum + c[(int)i];  //correct way
+            sum = sum + c[i];  //correct way
 
         }
         avg = sum/c.length;  //do not need to necessarily keep the average inside
