@@ -75,6 +75,17 @@ public class array1 {
            }
         }
         System.out.println(largest);
+
+
+        //find smallest
+        int[] e = {23,43,12,2,54};
+        int smallest = e[0];
+        for(int i=0;i<e.length;i++){
+            if(e[i]<smallest){
+                smallest = e[i];
+            }
+        }
+        System.out.println(smallest);
     }
 
 }
