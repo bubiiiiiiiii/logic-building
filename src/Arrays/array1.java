@@ -40,6 +40,12 @@ public class array1 {
         System.out.println(n[n.length - 1]);  //output: 12 it won't print 5 because here we're accessing the value on that index
         //length gives the number that is 6 length-1 won't give 5 it gives the value at index 5
         System.out.println(n.length-1);  //this gives length - 1
+
+        //traversing an array
+        int[] a = {23,65,76,34};
+        for(int i = 0; i<a.length; i++){
+            System.out.print(a[i] + " ");
+        }
     }
 
 }
