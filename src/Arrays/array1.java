@@ -59,9 +59,10 @@ public class array1 {
         float avg = 0;  //converted in float to get decimal value
         for(float i = 0; i<c.length;i++){
           //  System.out.println(c[i] + sum);//this is wrong it prints sum + element currently at i separately not the total sum
-            sum = sum + c[(int) i];  //correct way
-            avg = sum/c.length;
+            sum = sum + c[(int)i];  //correct way
+
         }
+        avg = sum/c.length;  //do not need to necessarily keep the average inside
         System.out.println(sum);
         System.out.println(avg);
     }
