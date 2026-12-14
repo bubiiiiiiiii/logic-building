@@ -48,8 +48,10 @@ public class array1 {
         }
 
         //reverse an array
-        /*int[] b = {12,54,34,76};
-        for(int i=b.length; i>=) */
+        int[] b = {12,54,34,76};
+        for(int i=b.length-1; i>=0; i--){
+            System.out.print(b[i] + " ");
+        }
     }
 
 }
