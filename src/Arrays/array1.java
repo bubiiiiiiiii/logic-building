@@ -65,6 +65,16 @@ public class array1 {
         avg = sum/c.length;  //do not need to necessarily keep the average inside
         System.out.println(sum);
         System.out.println(avg);
+
+        //find the largest
+        int[] d = {32,23,54,34,65,12};
+        int largest = d[0];
+        for(int i=0; i<d.length;i++){
+           if(d[i]> largest){
+               largest = d[i];
+           }
+        }
+        System.out.println(largest);
     }
 
 }
