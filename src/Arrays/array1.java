@@ -53,14 +53,17 @@ public class array1 {
             System.out.print(b[i] + " ");
         }
 
-        //sum of array
+        //sum of array  //let's find average of this too
         int[] c = {12,43,45,65};
         int sum = 0;
+        int avg = 0;
         for(int i = 0; i<c.length;i++){
           //  System.out.println(c[i] + sum);//this is wrong it prints sum + element currently at i separately not the total sum
             sum = sum + c[i];  //correct way
+            avg = sum/c.length;
         }
         System.out.println(sum);
+        System.out.println(avg);
     }
 
 }
