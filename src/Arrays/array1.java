@@ -103,15 +103,21 @@ public class array1 {
 
         //searching a number
         int[] g = {10, 25, 30, 45, 50};
-        int target = 30;
+        int target = 25;
+        boolean found = false;
         for(int i = 0; i<g.length; i++){
             if(g[i]==target){
+                found = true;
                 System.out.println("target found at" + " " + i);
-            }  //if not found then??
-            else{ //but there is a problem with this approach.what??
+            }
+            //if not found then??
+            /*else{ //but there is a problem with this approach.what??
                 //even if the target is found the else statement still gets printed 4 times
                 System.out.println("target not found");
-            }
+            }  */ //so we will use a boolean
+        }
+        if(found == false){
+            System.out.println("target not found");
         }
 
     }
