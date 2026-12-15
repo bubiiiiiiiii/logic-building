@@ -100,6 +100,19 @@ public class array1 {
         }
         System.out.println(even);
         System.out.println(odd);
+
+        //searching a number
+        int[] g = {10, 25, 30, 45, 50};
+        int target = 30;
+        for(int i = 0; i<g.length; i++){
+            if(g[i]==target){
+                System.out.println("target found at" + " " + i);
+            }  //if not found then??
+            else{
+                System.out.println("target not found");
+            }
+        }
+
     }
 
 }
