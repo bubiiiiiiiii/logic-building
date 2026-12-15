@@ -120,6 +120,17 @@ public class array1 {
             System.out.println("target not found");
         }
 
+
+        //count occurrence
+        int[] h = {10, 20, 10, 30, 10, 40, 20};
+        int t = 10;
+        int countt = 0;
+        for(int i=0;i<h.length;i++){
+            if(h[i]==t){
+                countt++;
+            }
+        }
+        System.out.println(countt);
     }
 
 }
