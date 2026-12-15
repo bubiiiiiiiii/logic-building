@@ -108,7 +108,8 @@ public class array1 {
             if(g[i]==target){
                 System.out.println("target found at" + " " + i);
             }  //if not found then??
-            else{
+            else{ //but there is a problem with this approach.what??
+                //even if the target is found the else statement still gets printed 4 times
                 System.out.println("target not found");
             }
         }
