@@ -125,8 +125,8 @@ public class array1 {
         int[] h = {10, 20, 10, 30, 10, 40, 20};
         int t = 10;
         int countt = 0;
-        for(int i=0;i<h.length;i++){
-            if(h[i]==t){
+        for (int j : h) {
+            if (j == t) {
                 countt++;
             }
         }
