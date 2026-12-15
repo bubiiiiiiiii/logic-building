@@ -86,6 +86,20 @@ public class array1 {
             }
         }
         System.out.println(smallest);
+
+        //counting even and odd numbers in an array
+        int[] f = {12, 7, 8, 15, 20, 3, 11,4};
+        int even = 0;
+        int odd = 0;
+        for(int i = 0; i<f.length; i++){
+            if(f[i]%2==0){
+                even++;
+            }else{
+                odd++;
+            }
+        }
+        System.out.println(even);
+        System.out.println(odd);
     }
 
 }
