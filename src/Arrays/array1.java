@@ -68,13 +68,13 @@ public class array1 {
 
         //find the largest
         int[] d = {32,23,54,34,65,12};
-        int largest = d[0];
+        int large = d[0];
         for(int i=0; i<d.length;i++){
-           if(d[i]> largest){
-               largest = d[i];
+           if(d[i]> large){
+               large = d[i];
            }
         }
-        System.out.println(largest);
+        System.out.println(large);
 
 
         //find smallest
@@ -131,6 +131,23 @@ public class array1 {
             }
         }
         System.out.println(countt);
+
+
+
+
+        //second largest
+        int[] ii = {23,32,34,64,54,65,63,36};
+        int largest = Integer.MIN_VALUE;
+        int second_largest = Integer.MIN_VALUE;
+        for(int i = 0;i<ii.length; i++){
+            if(ii[i]>largest){
+                second_largest = largest;
+                largest = ii[i];
+            }else if(ii[i]<largest && ii[i]>second_largest){
+                second_largest = ii[i];
+            }
+        }
+        System.out.println(second_largest);
     }
 
 }
