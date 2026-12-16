@@ -165,6 +165,20 @@ public class array1 {
             }
         }
         System.out.println(second_small);
+
+
+        //reverse an array(not just print backwards actually reverse the array)
+        int[] k = {10,20,30,40,50};
+        int start = k[0]; //pointer 1
+        int end = k.length - 1;  //pointer 2
+        while(start<end){
+          int temp = start;
+          start = end;
+          end = temp;
+          start++;
+          end--;
+        }
+        System.out.println();
     }
 
 }
