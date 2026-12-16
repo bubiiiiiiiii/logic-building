@@ -169,7 +169,7 @@ public class array1 {
 
         //reverse an array(not just print backwards actually reverse the array)
         int[] k = {10,20,30,40,50};
-        int start = k[0]; //pointer 1
+        int start = 0; //pointer 1  //it is a pointer representing index 0 not an array value that is why it is taken as 0 and not k[0]
         int end = k.length - 1;  //pointer 2
         while(start<end){
           int temp = start;
