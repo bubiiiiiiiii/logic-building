@@ -136,7 +136,9 @@ public class array1 {
 
 
         //distinct second largest
-        int[] ii = {23,32,34,64,54,65,63,36};
+        //lets take an example to see what distinct means
+        //int[] ii = {23,32,34,64,54,65,63,36};
+        int[] ii = {10,10,8}; //here if we were not talking about distinct second largest would be 10 but now it is 8
         int largest = Integer.MIN_VALUE; //this is to consider the negative numbers as well
         int second_largest = Integer.MIN_VALUE;
         for(int i = 0;i<ii.length; i++){
