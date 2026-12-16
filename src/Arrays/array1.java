@@ -135,15 +135,15 @@ public class array1 {
 
 
 
-        //second largest
+        //distinct second largest
         int[] ii = {23,32,34,64,54,65,63,36};
-        int largest = Integer.MIN_VALUE;
+        int largest = Integer.MIN_VALUE; //this is to consider the negative numbers as well
         int second_largest = Integer.MIN_VALUE;
         for(int i = 0;i<ii.length; i++){
             if(ii[i]>largest){
                 second_largest = largest;
                 largest = ii[i];
-            }else if(ii[i]<largest && ii[i]>second_largest){
+            }else if(ii[i]<largest && ii[i]>second_largest){  //this is to handle elements smaller than largest but greater than second largest
                 second_largest = ii[i];
             }
         }
