@@ -175,8 +175,8 @@ public class array1 {
           int temp = k[start];  //this is  swapping the pointers not the actual array values
           k[start] = k[end];  //now this swaps the actual values
           k[end] = temp;
-          start++;
-          end--;
+          start++;  //moves pointer forward
+          end--;  //moves pointer backwards
         }
         System.out.println();
     }
