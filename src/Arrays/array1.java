@@ -172,7 +172,7 @@ public class array1 {
         int start = 0; //pointer 1  //it is a pointer representing index 0 not an array value that is why it is taken as 0 and not k[0]
         int end = k.length - 1;  //pointer 2
         while(start<end){
-          int temp = start;
+          int temp = start;  //this is  swapping the pointers not the actual array values
           start = end;
           end = temp;
           start++;
