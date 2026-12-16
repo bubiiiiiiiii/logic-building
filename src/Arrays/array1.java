@@ -150,6 +150,21 @@ public class array1 {
             }
         }
         System.out.println(second_largest);
+
+
+        //second smallest
+        int[] j = {12,43,23,65,34,56};
+        int small = Integer.MAX_VALUE;
+        int second_small = Integer.MAX_VALUE;
+        for(int i = 0; i<j.length; i++){
+            if(j[i]<small){
+                second_small = small;
+                small = j[i];
+            }else if(j[i]>small && j[i]<second_small){
+                second_small = j[i];
+            }
+        }
+        System.out.println(second_small);
     }
 
 }
