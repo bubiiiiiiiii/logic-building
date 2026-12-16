@@ -178,7 +178,7 @@ public class array1 {
           start++;  //moves pointer forward
           end--;  //moves pointer backwards
         }
-        System.out.println();
+        //System.out.println();  this does not do shit we need to write a for loop to print the reversed array
     }
 
 }
