@@ -204,6 +204,18 @@ public class array1 {
         }
 
         System.out.println(Arrays.toString(m));
+
+
+        //
+        int[] nn = {5, 10, 15, 20, 25};
+
+        for(int i = 0; i < nn.length / 2; i++) {
+            int temp = nn[i];
+            nn[i] = nn[nn.length - 1 - i];
+            nn[nn.length - 1 - i] = temp;
+        }
+
+        System.out.println(Arrays.toString(nn));
     }
 
 }
