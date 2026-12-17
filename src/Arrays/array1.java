@@ -193,6 +193,17 @@ public class array1 {
         for(int i = 0; i < l.length; i++) {
             System.out.print(l[i] + " ");
         }
+
+        //
+        int[] m = {3, 6, 9, 12, 15};
+
+        for(int i = 0; i < m.length; i++) {
+            if(i % 2 == 0) {
+                m[i] = m[i] * 2;
+            }
+        }
+
+        System.out.println(Arrays.toString(m));
     }
 
 }
