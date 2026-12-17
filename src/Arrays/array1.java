@@ -182,6 +182,17 @@ public class array1 {
         for(int i = 0; i<k.length; i++){
             System.out.print(k[i] + " ");
         }
+
+        //
+        int[] l = {2, 4, 6, 8};
+
+        for(int i = 0; i < l.length; i++) {
+            l[i] = l[i] + i;
+        }
+
+        for(int i = 0; i < l.length; i++) {
+            System.out.print(l[i] + " ");
+        }
     }
 
 }
