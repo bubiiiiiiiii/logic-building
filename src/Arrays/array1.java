@@ -198,7 +198,7 @@ public class array1 {
         int[] m = {3, 6, 9, 12, 15};
 
         for(int i = 0; i < m.length; i++) {
-            if(i % 2 == 0) {
+            if(i % 2 == 0) {  //now something to note here we're dividing index number by 2 not the value at that index so we will only change values at 0 2 4
                 m[i] = m[i] * 2;
             }
         }
