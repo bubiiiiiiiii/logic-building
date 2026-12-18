@@ -216,6 +216,21 @@ public class array1 {
         }
 
         System.out.println(Arrays.toString(nn));
+
+
+        //duplicate
+        int[] o = {2,4,2,6,4,8};
+        boolean duplicate = false;
+        for(int i = 1; i<o.length; i++){
+            for(int z = 0; z<i; z++){
+            if(o[i]==o[i-1]){
+              duplicate = true;
+              break;
+            }
+        }
+            if(!duplicate){
+                System.out.print(o[i] + " ");
+            }
     }
 
-}
+}}
