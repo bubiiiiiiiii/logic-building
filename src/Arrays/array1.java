@@ -222,7 +222,9 @@ public class array1 {
         int[] o = {2,4,2,6,4,8};
         boolean duplicate = false;
         for(int i = 1; i<o.length; i++){
-            for(int z = 0; z<i; z++){
+            for(int z = 0; z<i; z++){  //here we have taken z<i and not z<o.length
+                //because z<i checks only the previous(elements in the back) and do not look at the elements ahead
+                //and for to know if an element has appeared or not we do not need to look forward
             if(o[i]==o[i-1]){
               duplicate = true;
               break;
