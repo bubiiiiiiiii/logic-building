@@ -232,6 +232,10 @@ public class array1 {
         }
             if(!duplicate){
                 System.out.print(o[i] + " ");
+
+
+                //print only duplicate elements
+
             }
     }
 
