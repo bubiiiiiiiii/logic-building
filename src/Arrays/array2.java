@@ -90,7 +90,7 @@ public class array2 {
         System.out.println(Arrays.toString(c));  //prints output in an array format
 
 
-        //rotate array by 1
+        //rotate array right by 1
         int[] d = {1,2,3,4,5};
         int temp = d[d.length - 1];  //this temporarily stores our last element
         for(int i = d.length-1; i>0; i--){  //we're moving backwards because if we move forward lose the original value by overwriting it before using it
@@ -102,6 +102,17 @@ public class array2 {
         d[0] = temp;//this puts the last element(5 in this case) at the 0 index
 
         System.out.println(Arrays.toString(d));  //gives a structured array also do not need to use for loop
+
+
+        //rotate to left by 1
+        int[] e = {1,2,3,4,5};
+        int t = e[0];
+        for(int i = 0; i<e.length-1;i++){  //we move forward in left rotation
+            e[i]  = e[i+1];  //index 0 stores value of index 1 and so on
+            //till here output would be {2,3,4,5,5}
+        }
+        e[e.length-1] = t;
+        System.out.println(Arrays.toString(e));
         }
 
 }
