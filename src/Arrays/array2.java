@@ -100,8 +100,8 @@ public class array2 {
             d[i]=d[i-1];
         }
         d[0] = temp;//this puts the last element(5 in this case) at the 0 index
-        for(int i = 0; i<d.length; i++){
-        System.out.println(d[i]);
-        }}
+
+        System.out.println(Arrays.toString(d));  //gives a structured array also do not need to use for loop
+        }
 
 }
