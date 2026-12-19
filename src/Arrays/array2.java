@@ -73,6 +73,8 @@ public class array2 {
 
 */
         //move zeroes to the end
+        //this is called the two pointer technique
+        //i traverses the array and j tells where to place the next element
         int[] c = {0, 5, 0, 3, 8, 0, 2};
         int j = 0;
         for(int i = 0; i<c.length; i++){
