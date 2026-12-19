@@ -122,7 +122,7 @@ public class array2 {
         int t2 = f[f.length-2];
         int t3 = f[f.length-1];
         for(int i = f.length-1; i>0;i--){
-            f[i]=f[i-1];
+            //f[i]=f[i-1];//this gives [5,6,7,4,5,6] elements at first r right but this is not the right output
         }
         f[0]=t1;
         f[1]=t2;
