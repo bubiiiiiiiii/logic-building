@@ -62,6 +62,11 @@ public class array2 {
         //now mathematically the formula for n natural numbers is
         //n(n+1)/2
         //but first of all we do not have n here we have size here
-    }
+        //also we have 1 number missing here so
+        //n here become size + 1 cuz 1 number is missing
+        //so our final formula for this problem becomes
+        //size+1(size+1+1)/2
+        //or (size+1)(size+2)/2
+        }
 
 }
