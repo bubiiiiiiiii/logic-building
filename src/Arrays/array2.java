@@ -77,13 +77,13 @@ public class array2 {
         //i traverses the array and j tells where to place the next element
         int[] c = {0, 5, 0, 3, 8, 0, 2};
         int j = 0;
-        for(int i = 0; i<c.length; i++){
+        for(int i = 0; i<c.length; i++){ //checks for non-zero element and place them at front using pointer j
             if(c[i]!=0){
                 c[j]=c[i];
                 j++;
             }
         }
-        while(j<c.length){
+        while(j<c.length){//fills the remaining positions with 0
             c[j]=0;
             j++;
         }
