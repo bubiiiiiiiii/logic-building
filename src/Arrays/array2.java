@@ -67,6 +67,9 @@ public class array2 {
         //so our final formula for this problem becomes
         //size+1(size+1+1)/2
         //or (size+1)(size+2)/2
+        expect = (size+1)*(size+2)/2;
+        int diff = expect-summ;
+        System.out.println(diff);
         }
 
 }
