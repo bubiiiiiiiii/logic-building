@@ -88,6 +88,16 @@ public class array2 {
             j++;
         }
         System.out.println(Arrays.toString(c));  //prints output in an array format
+
+
+        //rotate array by 1
+        int[] d = {1,2,3,4,5};
+        int temp = d[d.length - 1];
+        for(int i = d.length-1; i>0; i--){
+            d[i]=d[i-1];
         }
+        for(int i = 0; i<d.length; i++){
+        System.out.println(d[i]);
+        }}
 
 }
