@@ -59,6 +59,8 @@ public class array2 {
             summ += b[i];
         }
         System.out.println(summ);
+        //now mathematically the formula for n natural numbers is
+        //n(n+1)/2
     }
 
 }
