@@ -93,7 +93,9 @@ public class array2 {
         //rotate array by 1
         int[] d = {1,2,3,4,5};
         int temp = d[d.length - 1];
-        for(int i = d.length-1; i>0; i--){
+        for(int i = d.length-1; i>0; i--){  //we're moving backwards because if we move forward lose the original value by overwriting it before using it
+            //{1,1,1,1,1} this would be the output if we moved forward
+            //but since we're moving backwards now we have: {1,1,2,3,4}
             d[i]=d[i-1];
         }
         for(int i = 0; i<d.length; i++){
