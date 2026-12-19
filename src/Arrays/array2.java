@@ -92,13 +92,14 @@ public class array2 {
 
         //rotate array by 1
         int[] d = {1,2,3,4,5};
-        int temp = d[d.length - 1];
+        int temp = d[d.length - 1];  //this temporarily stores our last element
         for(int i = d.length-1; i>0; i--){  //we're moving backwards because if we move forward lose the original value by overwriting it before using it
             //{1,1,1,1,1} this would be the output if we moved forward
             //but since we're moving backwards now we have: {1,1,2,3,4}
             //now we have moved the elements forward by one without overwriting them we can place lat element on the 0 index
             d[i]=d[i-1];
         }
+        d[0] = temp;//this puts the last element(5 in this case) at the 0 index
         for(int i = 0; i<d.length; i++){
         System.out.println(d[i]);
         }}
