@@ -1,5 +1,8 @@
 package Arrays;
 import java.util.*;
+
+import static java.nio.file.Files.size;
+
 public class array2 {
     public static void main(String[] args) {
         //print only duplicate elements
@@ -51,5 +54,11 @@ public class array2 {
             b[i] = sc.nextInt();
         }
         System.out.println("array:" + Arrays.toString(b));
+
+        for(int i= 0; i<b.length; i++){  //calculates our actual sum
+            summ += b[i];
+        }
+        System.out.println(summ);
     }
+
 }
