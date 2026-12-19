@@ -43,7 +43,7 @@ public class array2 {
 
 
         //find missing number: we do not know the expected sum here
-        Scanner sc = new Scanner(System.in);
+     /*   Scanner sc = new Scanner(System.in);
         System.out.println("enter the number of elements: ");  //this entire logic is just for taking input from user rn
         int size = sc.nextInt();
         int[] b = new int[size];
@@ -70,6 +70,22 @@ public class array2 {
         expect = (size+1)*(size+2)/2;
         int diff = expect-summ;
         System.out.println(diff);
+
+*/
+        //move zeroes to the end
+        int[] c = {0, 5, 0, 3, 8, 0, 2};
+        int j = 0;
+        for(int i = 0; i<c.length; i++){
+            if(c[i]!=0){
+                c[j]=c[i];
+                j++;
+            }
+        }
+        while(j<c.length){
+            c[j]=0;
+            j++;
+        }
+        System.out.println(Arrays.toString(c));
         }
 
 }
