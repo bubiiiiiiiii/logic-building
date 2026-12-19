@@ -113,6 +113,21 @@ public class array2 {
         }
         e[e.length-1] = t;
         System.out.println(Arrays.toString(e));
+
+
+        //rotate by k positions
+        int[] f = {1,2,3,4,5,6,7};
+        int k = 3;
+        int t1 = f[f.length-3];
+        int t2 = f[f.length-2];
+        int t3 = f[f.length-1];
+        for(int i = f.length-1; i>0;i--){
+            f[i]=f[i-1];
+        }
+        f[0]=t1;
+        f[1]=t2;
+        f[2]=t3;
+        System.out.println(Arrays.toString(f));
         }
 
 }
