@@ -61,6 +61,7 @@ public class array2 {
         System.out.println(summ);
         //now mathematically the formula for n natural numbers is
         //n(n+1)/2
+        //but first of all we do not have n here we have size here
     }
 
 }
