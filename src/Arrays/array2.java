@@ -87,7 +87,7 @@ public class array2 {
             c[j]=0;
             j++;
         }
-        System.out.println(Arrays.toString(c));
+        System.out.println(Arrays.toString(c));  //prints output in an array format
         }
 
 }
