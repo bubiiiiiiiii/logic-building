@@ -1,5 +1,5 @@
 package Arrays;
-
+import java.util.*;
 public class array2 {
     public static void main(String[] args) {
         //print only duplicate elements
@@ -37,5 +37,19 @@ public class array2 {
         }
         difference = expected - sum;
         System.out.println(difference);
+
+
+        //find missing number: we do not know the expected sum here
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter the number of elements: ");  //this entire logic is just for taking input from user rn
+        int size = sc.nextInt();
+        int[] b = new int[size];
+        int summ = 0;
+        int expect;
+        System.out.println("Enter " + size + " integers:");
+        for (int i = 0; i < b.length; i++) {
+            b[i] = sc.nextInt();
+        }
+        System.out.println("array:" + Arrays.toString(b));
     }
 }
