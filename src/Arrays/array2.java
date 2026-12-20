@@ -147,6 +147,22 @@ public class array2 {
             System.out.println("array is sorted");
         }else{
         System.out.println("array is not sorted");
-        }}
+        }
+
+
+        //second largest without sorted
+        int[] h = {12,32,34,31,65,56};
+        int largest = Integer.MIN_VALUE;
+        int second_largest = Integer.MIN_VALUE;
+        for(int i = 0; i<h.length; i++){
+            if(h[i]> largest){
+                second_largest = largest;
+                largest = h[i];
+            }else if(h[i]<largest && h[i]>second_largest){
+                second_largest = h[i];
+            }
+        }
+        System.out.println(second_largest);
+    }
 
 }
