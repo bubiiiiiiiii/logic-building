@@ -131,6 +131,22 @@ public class array2 {
         f[1]=t2;
         f[2]=t3;
         System.out.println(Arrays.toString(f));
+
+
+
+        //check is an array is sorted or not
+        int[] g = {2,3,4,5,6};
+        boolean sorted = true;
+        for(int i = 1; i<g.length; i++){
+            if(g[i-1]>g[i]){
+                sorted = false;
+                break;
+            }
         }
+        if(sorted) {
+            System.out.println("array is sorted");
+        }else{
+        System.out.println("array is not sorted");
+        }}
 
 }
