@@ -121,7 +121,8 @@ public class array2 {
         int t1 = f[f.length-3];
         int t2 = f[f.length-2];
         int t3 = f[f.length-1];
-        for(int i = f.length-1; i>0;i--){
+        for(int i = f.length-1; i>=k;i--){ //but if we start from length-1 and go till 0 we will get negative values
+            //that is why we will keep the condition >= k
             //f[i]=f[i-1];//this gives [5,6,7,4,5,6] elements at first r right but this is not the right output
             //we want to shift by 3 not 1 so instead of 1 we will use 3
             f[i] = f[i-3];
