@@ -152,13 +152,13 @@ public class array2 {
 
         //second largest without sorted
         int[] h = {12,32,34,31,65,56};
-        int largest = Integer.MIN_VALUE;
+        int largest = Integer.MIN_VALUE;  //should always initialize with minvalue cuz it checks for negative numbers as well
         int second_largest = Integer.MIN_VALUE;
         for(int i = 0; i<h.length; i++){
             if(h[i]> largest){
                 second_largest = largest;
                 largest = h[i];
-            }else if(h[i]<largest && h[i]>second_largest){
+            }else if(h[i]<largest && h[i]>second_largest){ //should always have this condition as well in case our current element is smaller than largest but greater than second largest
                 second_largest = h[i];
             }
         }
