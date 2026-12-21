@@ -11,6 +11,7 @@ public class array3 {
         for(int i = 0; i<arr.length; i++){
             for(int j = 0; j<arr[i].length; j++){
                 //System.out.println(Arrays.toString(arr[i]));  //so we can not use this here because this prints an entire row as a string.
+                System.out.print(arr[i][j] + " ");
             }
             System.out.println();
         }
