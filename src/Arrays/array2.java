@@ -163,6 +163,20 @@ public class array2 {
             }
         }
         System.out.println(second_largest);
-    }
 
-}
+
+
+        //remove duplicates
+                int[] z = {2,2,3,4,4,5,6};
+                int y = 1;
+                for(int i =1; i<arr.length; i++){
+                    if(arr[i]!=arr[i-1]){
+                        arr[j] = arr[i];
+                        y++;
+                    }
+                }
+                System.out.println(y);
+                System.out.println(Arrays.toString(z));
+            }
+        }
+
