@@ -15,5 +15,23 @@ public class array3 {
             }
             System.out.println();
         }
+
+
+        //taking user input
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter number of rows:");
+        int rows = sc.nextInt();
+
+        System.out.println("Enter number of columns:");
+        int cols = sc.nextInt();
+
+        int[][] a = new int[rows][cols];
+
+        for(int i = 0; i < a.length; i++) {
+            for(int j = 0; j < a[i].length; j++) {
+                a[i][j] = sc.nextInt();
+            }
+        }
     }
 }
